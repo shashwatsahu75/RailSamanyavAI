@@ -15,7 +15,7 @@ An AI-driven decision-support platform for optimising railway maintenance blocks
 </p>
 
 **GitHub:**
-https://github.com/ggthedeveloper/RailSamanvayAI
+https://github.com/shashwatsahu75/RailSamanyavAI
 
 **Live Demo:**
 https://rail-samanvay-ai.vercel.app/
